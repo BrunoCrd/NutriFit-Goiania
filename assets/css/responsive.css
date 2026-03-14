@@ -1,0 +1,32 @@
+@media (max-width:960px){
+  .hero-inner{-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column}
+  .hero-photo-col{display:none}
+  .hero h1{font-size:2.8rem}
+  .about-grid{-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;gap:48px}
+  .about-img-col{-webkit-box-flex:1;-ms-flex:1 1 auto;flex:1 1 auto;width:100%}
+  .about-content{width:100%}
+  .contact-grid{-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column}
+  .nav-links{display:none}
+  .hamburger{display:-webkit-box;display:-ms-flexbox;display:flex}
+  .footer-inner{-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;text-align:center}
+  .footer-links{-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center}
+  .sec-h{font-size:2rem}
+}
+@media (max-width:600px){
+  .hero{padding:80px 0 40px}
+  .hero h1{font-size:2.1rem}
+  .hero-nums{gap:16px}
+  .hn-val{font-size:1.6rem}
+  .hn-div{display:none}
+  .sec-h{font-size:1.7rem}
+  .srv-card{-webkit-box-flex:1;-ms-flex:1 1 100%;flex:1 1 100%}
+  .testi-card{-webkit-box-flex:1;-ms-flex:1 1 100%;flex:1 1 100%}
+  .step{-webkit-box-flex:1;-ms-flex:1 1 100%;flex:1 1 100%}
+  .stat-item{-webkit-box-flex:1;-ms-flex:1 1 40%;flex:1 1 40%}
+  .cta-card{padding:36px 24px}
+  .cta-h{font-size:1.7rem}
+  .f-row{-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column}
+  .trust-inner{gap:16px}
+  .trust-item{font-size:.72rem}
+  .wa-fab{bottom:16px;right:16px;width:48px;height:48px;font-size:1.3rem}
+}
