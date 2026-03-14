@@ -1,0 +1,28 @@
+:root{
+  --color-green-900:#0d1f12;
+  --color-green-800:#1a3d25;
+  --color-green-700:#1a472a;
+  --color-green-600:#2d6a4f;
+  --color-green-500:#40916c;
+  --color-green-400:#74c69d;
+  --color-green-100:#d8f3dc;
+  --color-green-50:#f8fdf9;
+  --color-accent-500:#e76f51;
+  --color-accent-400:#f4a261;
+  --color-white:#ffffff;
+  --color-text:#2d4a35;
+  --color-muted:#6b8f71;
+  --color-border:rgba(64,145,108,0.15);
+  --font-display:'Playfair Display',Georgia,serif;
+  --font-body:'Inter',Arial,sans-serif;
+  --text-xs:.72rem;--text-sm:.84rem;--text-base:1rem;
+  --text-lg:1.125rem;--text-2xl:1.5rem;--text-4xl:2.25rem;
+  --sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;
+  --sp-5:20px;--sp-6:24px;--sp-8:32px;--sp-10:40px;
+  --sp-12:48px;--sp-16:64px;--sp-20:80px;
+  --r-sm:6px;--r-md:10px;--r-lg:16px;--r-xl:20px;--r-full:9999px;
+  --shadow-sm:0 2px 12px rgba(26,71,42,.08);
+  --shadow-md:0 8px 32px rgba(26,71,42,.12);
+  --shadow-lg:0 20px 60px rgba(26,71,42,.18);
+  --transition:.25s ease;
+}

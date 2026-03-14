@@ -1,0 +1,7 @@
+@media print{
+  .nav,.wa-fab,.mobile-menu,.hamburger{display:none!important}
+  .hero{min-height:auto;padding:40px 0}
+  .pad{padding:40px 0}
+  body{color:#000!important}
+  a{color:#000!important}
+}

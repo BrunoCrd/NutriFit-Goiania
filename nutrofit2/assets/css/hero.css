@@ -1,0 +1,40 @@
+.hero{min-height:100vh;background:#1a3d25;padding:100px 0 60px;position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:-webkit-linear-gradient(160deg,#0a1a0f 0%,#1a3d25 40%,#1a5c38 70%,#2d7a4f 100%);background:linear-gradient(160deg,#0a1a0f 0%,#1a3d25 40%,#1a5c38 70%,#2d7a4f 100%)}
+.hero-glow{position:absolute;width:600px;height:600px;top:-150px;right:-100px;border-radius:50%;background:radial-gradient(circle,rgba(116,198,157,.15) 0%,transparent 65%);pointer-events:none}
+.hero-inner{position:relative;z-index:2;display:-webkit-box;display:-ms-flexbox;display:flex;gap:60px;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:justify;-ms-flex-pack:justify;justify-content:space-between}
+.hero-content{-webkit-box-flex:1;-ms-flex:1;flex:1;min-width:0}
+.hero-label{display:-webkit-inline-box;display:-ms-inline-flexbox;display:inline-flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;gap:8px;padding:6px 14px;border:1px solid rgba(116,198,157,.35);border-radius:999px;color:rgba(255,255,255,.75);font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:20px}
+.label-dot{width:6px;height:6px;border-radius:50%;background:#74c69d}
+.hero h1{font-family:'Playfair Display',Georgia,serif;font-size:3.6rem;font-weight:900;color:#fff;line-height:1.1;letter-spacing:-.5px;margin-bottom:20px}
+.hero h1 em{font-style:italic;color:#74c69d}
+.hero-desc{color:rgba(255,255,255,.65);font-size:1rem;line-height:1.8;max-width:480px;margin-bottom:32px;font-weight:300}
+.hero-actions{display:-webkit-box;display:-ms-flexbox;display:flex;gap:12px;-ms-flex-wrap:wrap;flex-wrap:wrap;margin-bottom:40px}
+.btn-primary{display:-webkit-inline-box;display:-ms-inline-flexbox;display:inline-flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;gap:8px;padding:14px 28px;background:#fff;color:#1a472a;border-radius:999px;font-weight:700;font-size:.9rem;border:none;-webkit-transition:.25s;transition:.25s;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.btn-primary:hover{-webkit-transform:translateY(-2px);transform:translateY(-2px);box-shadow:0 14px 36px rgba(0,0,0,.28)}
+.btn-sec{display:-webkit-inline-box;display:-ms-inline-flexbox;display:inline-flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;gap:8px;padding:14px 24px;border:1.5px solid rgba(255,255,255,.25);color:rgba(255,255,255,.9);border-radius:999px;font-weight:600;font-size:.9rem;background:transparent;-webkit-transition:.25s;transition:.25s}
+.btn-sec:hover{background:rgba(255,255,255,.1)}
+.hero-nums{display:-webkit-box;display:-ms-flexbox;display:flex;gap:32px;-ms-flex-wrap:wrap;flex-wrap:wrap}
+.hn{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;background:rgba(74,222,128,.08);border:1.5px solid rgba(74,222,128,.3);border-radius:12px;padding:12px 16px;backdrop-filter:blur(8px)}
+.hn-val{font-family:'Playfair Display',Georgia,serif;font-size:2rem;font-weight:700;color:#4ade80;line-height:1;text-shadow:0 0 24px rgba(74,222,128,.3)}
+.hn-label{color:#86efac;font-size:.72rem;margin-top:4px;font-weight:600}
+.hn-div{width:1px;background:rgba(255,255,255,.15)}
+/* Coluna da foto — só aparece se tiver imagem */
+.hero-photo-col{width:440px;-ms-flex-negative:0;flex-shrink:0;position:relative}
+.hero-photo-col.no-image{display:none}
+.hero-photo-frame{border-radius:20px;overflow:hidden;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.hero-photo-frame img{width:100%;display:block;-o-object-fit:cover;object-fit:cover;-o-object-position:top center;object-position:top center;max-height:520px}
+.hero-photo-overlay{position:absolute;bottom:0;left:0;right:0;height:45%;background:-webkit-linear-gradient(top,transparent,rgba(10,26,15,.8));background:linear-gradient(to bottom,transparent,rgba(10,26,15,.8));pointer-events:none}
+.photo-badge{position:absolute;bottom:20px;left:16px;right:16px;background:rgba(255,255,255,.95);border-radius:12px;padding:14px 16px;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;gap:10px;z-index:2}
+.pb-av{width:40px;height:40px;border-radius:50%;background:#40916c;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center;font-size:1.2rem;-ms-flex-negative:0;flex-shrink:0}
+.pb-name{font-weight:700;font-size:.88rem;color:#0d1f12;line-height:1.2}
+.pb-role{font-size:.72rem;color:#6b8f71}
+.pb-check{margin-left:auto;width:26px;height:26px;border-radius:50%;background:#40916c;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center;color:#fff;font-size:.75rem;-ms-flex-negative:0;flex-shrink:0}
+/* Floating cards — posição relativa ao hero, não à foto */
+.fc-row{display:-webkit-box;display:-ms-flexbox;display:flex;-ms-flex-wrap:wrap;flex-wrap:wrap;gap:10px;margin-top:24px}
+.fc{display:-webkit-inline-box;display:-ms-inline-flexbox;display:inline-flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:8px 14px;font-size:.78rem;font-weight:600;color:#fff;white-space:nowrap;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.fc-ic{width:26px;height:26px;border-radius:6px;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center;font-size:.88rem;-ms-flex-negative:0;flex-shrink:0}
+/* Cards absolutos só quando há foto */
+.hero-photo-col .fc{position:absolute;background:#fff;color:#2d4a35;border:none;box-shadow:0 8px 28px rgba(0,0,0,.18)}
+.hero-photo-col .fc1{top:-16px;right:-24px}
+.hero-photo-col .fc2{top:42%;left:-44px}
+.hero-photo-col .fc3{bottom:105px;right:-36px}
